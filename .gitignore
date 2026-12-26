@@ -1,0 +1,6 @@
+lingua.exe
+*.o
+*.obj
+*.class
+SnakeGame.java
+snake-preview.png
